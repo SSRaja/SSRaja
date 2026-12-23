@@ -18,6 +18,10 @@ One in five customers left the bank. I compared class weighting, upsampling and 
 
 Saturday rides from the Loop to O'Hare took about 7 minutes longer in rain. That result is weaker than it looks: the rain fell on two Saturdays, and once each start hour counts once, the difference is no longer significant. *SQL, pandas, SciPy.*
 
+**[OilyGiant: which region to drill](https://github.com/SSRaja/oilygiant-drilling-risk-analysis)**
+
+Only one of three regions stayed under a 2.5% limit on the risk of losing money, and in one of eight extra data splits it did so narrowly. Its model is almost exact because of a single feature in a synthetic dataset, so that's the first thing I'd question with real wells. *pandas, scikit-learn.*
+
 **[Instacart: what goes into the cart first](https://github.com/SSRaja/instacart-shopping-analysis)**
 
 Bananas and whole milk go into shopping carts first about twice as often as expected by chance. I proposed an experiment to test whether the order products appear in the app influences what shoppers add first. *pandas, Matplotlib.*
