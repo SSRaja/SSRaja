@@ -4,7 +4,7 @@ Product designer in Chicago. I research, design, and prototype in code.
 
 My recent work is about when people should trust what an AI tells them. I'm also studying data science and machine learning, so I can argue with the model on its own terms.
 
-[sharathraja.com](https://sharathraja.com) · [LinkedIn](https://www.linkedin.com/in/sharathraja/)
+[Design Portfolio](https://sharathraja.com/r/github) · [LinkedIn](https://www.linkedin.com/in/sharathraja/)
 
 ### Selected projects
 
